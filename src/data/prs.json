@@ -1,0 +1,258 @@
+[
+  {
+    "repo": "OpenEnv",
+    "path": "openenv/OpenEnv",
+    "number": 1631,
+    "area": "env",
+    "merged": "2026-11-17",
+    "fix": "The FinQA reward cut `\\boxed{}` answers at the first `}`, so a correct answer with `\\text{}` inside scored 0."
+  },
+  {
+    "repo": "virtualenv",
+    "path": "pypa/virtualenv",
+    "number": 3514,
+    "area": "pkg",
+    "merged": "2026-11-06",
+    "fix": "The csh activator left `PYTHONHOME` set, so the activated interpreter could not start at all."
+  },
+  {
+    "repo": "tox",
+    "path": "tox-dev/tox",
+    "number": 4371,
+    "area": "pkg",
+    "merged": "2026-11-02",
+    "fix": "A `re.VERBOSE` regex dropped a literal space, so commented-out PEP 723 lines were read as live metadata."
+  },
+  {
+    "repo": "pytest-randomly",
+    "path": "pytest-dev/pytest-randomly",
+    "number": 755,
+    "area": "test",
+    "merged": "2026-11-08",
+    "fix": "With xdist, `--randomly-seed=last --cache-clear` gave every worker its own seed and crashed collection."
+  },
+  {
+    "repo": "filelock",
+    "path": "tox-dev/filelock",
+    "number": 908,
+    "area": "lib",
+    "merged": "2026-11-04",
+    "fix": "Read-write locks took `blocking=0` as blocking and waited the full timeout."
+  },
+  {
+    "repo": "nox",
+    "path": "wntrblm/nox",
+    "number": 1234,
+    "area": "test",
+    "merged": "2026-11-16",
+    "fix": "`nox --report` crashed on a `Path` parametrize value and left the report file cut off."
+  },
+  {
+    "repo": "flake8-bugbear",
+    "path": "PyCQA/flake8-bugbear",
+    "number": 633,
+    "area": "test",
+    "merged": "2026-11-16",
+    "fix": "B021 (f-string used as a docstring) never ran on `async def`, so those were silently missed."
+  },
+  {
+    "repo": "pipdeptree",
+    "path": "tox-dev/pipdeptree",
+    "number": 882,
+    "area": "pkg",
+    "merged": "2026-11-18",
+    "fix": "With `--reverse` and `--depth`, Graphviz output put missing requirements at the wrong depth, unlike the text tree."
+  },
+  {
+    "repo": "tox-uv",
+    "path": "tox-dev/tox-uv",
+    "number": 418,
+    "area": "pkg",
+    "merged": "2026-11-06",
+    "fix": "Changing `system_site_packages` never recreated the environment, so the setting had no effect either way."
+  },
+  {
+    "repo": "tox",
+    "path": "tox-dev/tox",
+    "number": 4393,
+    "area": "pkg",
+    "merged": "2026-11-17",
+    "fix": "Changing `system_site_packages` on an existing environment did nothing, so it kept the old value until `tox -r`."
+  },
+  {
+    "repo": "pyproject-api",
+    "path": "tox-dev/pyproject-api",
+    "number": 354,
+    "area": "pkg",
+    "merged": "2026-11-07",
+    "fix": "`ensure_empty_dir` followed symlinks: a dangling link raised, and a link to a directory emptied its target."
+  },
+  {
+    "repo": "mdit-py-plugins",
+    "path": "executablebooks/mdit-py-plugins",
+    "number": 172,
+    "area": "docs",
+    "merged": "2026-11-12",
+    "fix": "A tab after `[ ]` counted as a task but dropped the checkbox, and `label_after` leaked raw `id=` text into the page."
+  },
+  {
+    "repo": "pymdown-extensions",
+    "path": "facelessuser/pymdown-extensions",
+    "number": 3052,
+    "area": "docs",
+    "merged": "2026-11-16",
+    "fix": "Keys swallowed escaped backslashes in quoted keys, so only the last escaped character survived."
+  },
+  {
+    "repo": "sphinx-autodoc-typehints",
+    "path": "tox-dev/sphinx-autodoc-typehints",
+    "number": 1124,
+    "area": "docs",
+    "merged": "2026-11-18",
+    "fix": "A parameter ending in an underscore, like `lambda_`, lost the type its docstring gave it."
+  },
+  {
+    "repo": "sphinx-argparse-cli",
+    "path": "tox-dev/sphinx-argparse-cli",
+    "number": 405,
+    "area": "docs",
+    "merged": "2026-11-18",
+    "fix": "Help that already used `%(default)s` got a second `(default: ...)` appended."
+  },
+  {
+    "repo": "platformdirs",
+    "path": "tox-dev/platformdirs",
+    "number": 686,
+    "area": "lib",
+    "merged": "2026-11-04",
+    "fix": "Media and fonts functions couldn't take `use_site_for_root` like their properties."
+  },
+  {
+    "repo": "more-itertools",
+    "path": "more-itertools/more-itertools",
+    "number": 1346,
+    "area": "lib",
+    "merged": "2026-11-09",
+    "fix": "Type stubs for `concurrent_tee` and `serialize` disagreed with the runtime code."
+  },
+  {
+    "repo": "wcmatch",
+    "path": "facelessuser/wcmatch",
+    "number": 280,
+    "area": "lib",
+    "merged": "2026-11-14",
+    "fix": "With `MINUSNEGATE`, `-~/*.py` never expanded the tilde and excluded nothing."
+  },
+  {
+    "repo": "bracex",
+    "path": "facelessuser/bracex",
+    "number": 64,
+    "area": "lib",
+    "merged": "2026-11-16",
+    "fix": "Ranges whose span overflows int64 were expanded, where Bash 5.3 keeps them literal."
+  },
+  {
+    "repo": "parse",
+    "path": "r1chardj0n3s/parse",
+    "number": 286,
+    "area": "lib",
+    "merged": "2026-11-15",
+    "fix": "The `e` and `g` types rejected `+nan` and ` inf`, which `str.format()` itself writes."
+  },
+  {
+    "repo": "backrefs",
+    "path": "facelessuser/backrefs",
+    "number": 220,
+    "area": "lib",
+    "merged": "2026-11-16",
+    "fix": "A null escape at the end of a replace template raised `PatternError` where `re` returns `\\x00`."
+  },
+  {
+    "repo": "sqlacodegen",
+    "path": "agronholm/sqlacodegen",
+    "number": 491,
+    "area": "lib",
+    "merged": "2026-11-18",
+    "fix": "A column named `registry` wasn't renamed like `metadata`, so generated code warned on import."
+  },
+  {
+    "repo": "exceptiongroup",
+    "path": "agronholm/exceptiongroup",
+    "number": 169,
+    "area": "lib",
+    "merged": "2026-11-19",
+    "fix": "`subgroup()` and `split()` didn't check what `derive()` returned, so a broken override got an `AttributeError` or no error at all."
+  },
+  {
+    "repo": "exceptiongroup",
+    "path": "agronholm/exceptiongroup",
+    "number": 170,
+    "area": "lib",
+    "merged": "2026-11-19",
+    "fix": "A class that isn't an exception type, like `bool`, was used as a predicate and quietly matched everything."
+  },
+  {
+    "repo": "hist",
+    "path": "scikit-hep/hist",
+    "number": 766,
+    "area": "lib",
+    "merged": "2026-11-15",
+    "fix": "`ChunkedHist.to_hist()` labelled category axes with their name, so adding it to its source failed."
+  },
+  {
+    "repo": "decaylanguage",
+    "path": "scikit-hep/decaylanguage",
+    "number": 650,
+    "area": "lib",
+    "merged": "2026-11-16",
+    "fix": "`DescriptorFormat` saved the config when built, so nested `with` blocks restored the wrong format on exit."
+  },
+  {
+    "repo": "TransformerLens",
+    "path": "TransformerLensOrg/TransformerLens",
+    "number": 1965,
+    "area": "ml",
+    "merged": "2026-11-02",
+    "fix": "Eval helpers hardcoded `\"cuda\"`, so they crashed on CPU and Apple MPS machines."
+  },
+  {
+    "repo": "SAELens",
+    "path": "decoderesearch/SAELens",
+    "number": 776,
+    "area": "ml",
+    "merged": "2026-11-02",
+    "fix": "Unseeded calls to `random_firing_probabilities` returned identical values every time."
+  },
+  {
+    "repo": "nnsight",
+    "path": "ndif-team/nnsight",
+    "number": 800,
+    "area": "ml",
+    "merged": "2026-11-02",
+    "fix": "Batched `.skip()` lost the output's container type, breaking namedtuple and ModelOutput results."
+  },
+  {
+    "repo": "delphi",
+    "path": "EleutherAI/delphi",
+    "number": 192,
+    "area": "ml",
+    "merged": "2026-11-02",
+    "fix": "`split_quantiles` dropped the remainder, so small requests scored a latent on zero examples."
+  },
+  {
+    "repo": "TransformerLens",
+    "path": "TransformerLensOrg/TransformerLens",
+    "number": 1976,
+    "area": "ml",
+    "merged": "2026-11-06",
+    "fix": "`stack_head_results` silently returned the wrong residual stream for a negative layer."
+  },
+  {
+    "repo": "TransformerLens",
+    "path": "TransformerLensOrg/TransformerLens",
+    "number": 2012,
+    "area": "ml",
+    "merged": "2026-11-10",
+    "fix": "`sample_logits` checked `top_k` and `top_p` only in the sampling branch, so greedy calls accepted any value."
+  }
+]
